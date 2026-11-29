@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Protfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" type="text/css" href="./index.css">
+</head>
+
+<body class="bg-dar">
+  <!-- NAVBAR  -->
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid">
+      <h1 class="navbar-brand text-light" href="#"><span>Portfolio</span></h1>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon menuicon"></span>
+      </button>
+      <div class="collapse navbar-collapse menu position-relative" id="navbarSupportedContent">
+        <ul class="navbar-nav  mb-2 mb-lg-0 d-flex">
+          <li class="nav-item">
+            <a class="nav-link active text-light" aria-current="page" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light" href="#about">About</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link text-light" href="#skills" id="navbarDropdown" role="button" aria-expanded="false">
+              Skill
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light" href="#project" tabindex="-1" aria-disabled="true">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light" href="#contacts" tabindex="-1" aria-disabled="true">Contact</a>
+          </li>
+
+        </ul>
+        <!------------- CV BUTTON  ------------------>
+        <div class="resumebut">
+          <a href="./MUTHUKUMARASAMI_K_Resume.pdf">Download CV <i class="fa-solid fa-download"></i></a>
+
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!------------ HOMEPAGE  --------------------->
+  <div id="home">
+    <!---------------- VIDEO FOR BACKGROUND  ------------->
+    <video src="./frontendvideo.mp4" autoplay loop muted plays></video>
+    <!--------------- HEROSECTION  ------------------->
+    <section class="herosection">
+      <div class="herocontent">
+        <button><i class="fa-solid fa-circle"></i> Open to work</button>
+        <!--------------- HERONAME AND DETAILS  --------------->
+        <div class="heroname">
+          <h1>Hi, I'm Muthukumarasami<span class="douts">.</span>
+            <h1>I build fast, responsive </h1>
+            <h1><span class="one">web interfaces.</span></h1>
+            <p>Frontend developer working with HTML, CSS, Bootstrap and JavaScript. I turn designs into clean,
+              accessible pages that feel quick on every screen</p>
+        </div>
+        <!----------------- BUTTON  ------------------->
+        <div class="contact d-flex gap-4">
+          <button class="projectbut">View Projects</button>
+          <button class="contactbut">Contact Me</button>
+        </div>
+      </div>
+      <!---------------------- HEROIMAGE  ------------------->
+      <div class="heroimage">
+        <img src="./surya image 3.png" alt="">
+      </div>
+      <!------------------ SKILLS LOGO IMAGE  ------------------------->
+      <div class="code d-flex">
+        <img src="./html logo.jpeg" class="htmllogo" />
+        <img src="./css logo .jpeg" class="csslogo" />
+        <img src="./bootstrap logo.jpeg" class="bootstraplogo">
+        <img src="./javascript logo.jpeg" class="javascriptlogo">
+      </div>
+    </section>
+  </div>
+  <!------------------------ ABOUT ME  ----------------------------->
+  <div class="aboutme" id="about">
+    <h1>About</h1>
+    <section class="userinformation">
+      <!------------------- ABOUT USER IMAGE  --------------------------->
+      <div class="aboutimage">
+        <div>
+          <img src="./surya1-removebg-preview.png" class="suryaimage" />
+        </div>
+        <!------------------ LINES FOR HOVER EFFECT  ------------------------>
+        <span class="topline"></span>
+        <span class="leftline"></span>
+        <span class="rightline"></span>
+        <span class="bottomline"></span>
+      </div>
+      <!--------------- ABOUT CONTENT  ------------>
+      <div class="aboutcontent">
+        <h1>I AM AVAILABLE FOR <span class="developer">FRONT END DEVELOPER</span></h1>
+        <p>Hi, I’m [Muthukumarasami], a passionate Front-End Developer dedicated to creating visually appealing and
+          user-friendly websites. I specialize in building responsive, modern, and interactive web interfaces using
+          technologies like HTML, CSS, Bootstrap and JavaScript.</p>
+        <div class="username mt-4 d-flex gap-5">
+          <div class="d-flex align-items-center gap-3 usericon ps-3">
+            <i class="fa-solid fa-user-tie"></i>
+            <div>
+              <p>Name</p>
+              <h4>Muthukumarasami</h4>
+            </div>
+          </div>
+          <!-------------- DEEGREE ---------------->
+          <div class="d-flex align-items-center gap-3 usericon ps-3">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div>
+              <p>Education</p>
+              <h4>BCA</h4>
+            </div>
+          </div>
+        </div>
+        <!----------- 2RD BOX  ----------------->
+        <div class="username mt-4 d-flex gap-5">
+          <div class="d-flex align-items-center gap-3 usericon ps-3">
+            <img src="./experiences.png" class="experiences">
+            <div>
+              <p>Experience</p>
+              <h4>Fresher</h4>
+            </div>
+          </div>
+          <!-------------- DEEGREE ---------------->
+          <div class="d-flex align-items-center gap-3 usericon ps-3">
+            <img src="./loction.png" class="loction">
+            <div>
+              <p>Location</p>
+              <h4>Chennai</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </div>
+  <!---------------- SKILLS SECTION  --------------------->
+  <div class="siklls" id="skills">
+    <h1 class="text-center pt-4 text-light">My Technical Skills</h1>
+    <section class="technical">
+
+      <div class="technicalname">
+
+        <!----------- 1ST SECTIONS FOR SKILLS  ------------>
+        <div class="first skillsbox">
+          <div class="tech1">
+            <div class="d-flex align-items-center justify-content-center">
+              <img src="./HTML5.png" class="img1">
+            </div>
+            <h2 class="text-center text-light pt-3">HTML5</h2>
+            <div class="whiteline">
+              <div class="blueline"></div>
+              <h3>90%</h3>
+            </div>
+          </div>
+          <!---------- CSS  ------------------->
+          <div class="tech1">
+            <div class="d-flex align-items-center justify-content-center">
+              <img src="./CSS3.png" class="img1">
+            </div>
+            <h2 class="text-center text-light pt-3">CSS</h2>
+            <div class="whiteline">
+              <div class="blueline"></div>
+              <h3>90%</h3>
+            </div>
+          </div>
+        </div>
+        <!---------- 2RD SECTIONS FOR SKILLS -------------->
+        <div class="second skillsbox">
+          <div class="tech1">
+            <div class="d-flex align-items-center justify-content-center">
+              <img src="./JavaScript.png" class="img1">
+            </div>
+            <h2 class="text-center text-light pt-3">JAVASCRIPT</h2>
+            <div class="whiteline">
+              <div class="blueline"></div>
+              <h3>90%</h3>
+            </div>
+          </div>
+          <!--------- CSS  ----------------->
+          <div class="tech1">
+            <div class="d-flex align-items-center justify-content-center">
+              <img src="./Bootstrap.png" class="img1">
+            </div>
+            <h2 class="text-center text-light pt-3">BOOSTSTRAP</h2>
+            <div class="whiteline">
+              <div class="blueline"></div>
+              <h3>90%</h3>
+            </div>
+          </div>
+        </div>
+        <!---------- 3RD SECTIONS FOR SECTION  ------------>
+        <div class="third skillsbox">
+          <div class="tech1">
+            <div class="d-flex align-items-center justify-content-center">
+              <img src="./Java.png" class="img1">
+            </div>
+            <h2 class="text-center text-light pt-3">JAVA</h2>
+            <div class="whiteline">
+              <div class="blueline"></div>
+              <h3>90%</h3>
+            </div>
+          </div>
+          <!---------- CSS  ------------------->
+          <div class="tech1">
+            <div class="d-flex align-items-center justify-content-center">
+              <img src="./MySQL.png" class="img1">
+            </div>
+            <h2 class="text-center text-light pt-3">MY SQL</h2>
+            <div class="whiteline">
+              <div class="blueline"></div>
+              <h3>90%</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <!---------------------- PROJECT  ------------------------>
+  <div class="project" id="project">
+    <h1 class="text-center pt-4 text-light">My Project</h1>
+    <section class="projectcontent">
+      <div class="project1 main">
+        <div class="projectimage">
+          <img src="./global.jpg" />
+        </div>
+        <div class="innerbox">
+          <h2>Project-1</h2>
+        </div>
+      </div>
+
+      <div class="project1content">
+        <h2 class="text-light">Project : Name</h2>
+        <p>A profile picture is the image that represents a social media account in all its interactions across a
+          platform.sellA profile picture is the image that represents a social media account in all its interactions
+          across a platform.</p>
+        <button><i class="fa-solid fa-link"></i> http/hello</button>
+      </div>
+    </section>
+
+    <!------------- PROJECT -2  --------------------->
+    <section class="projectcontent project2">
+      <div class="project1 main main2">
+        <div class="projectimage">
+          <img src="./global.jpg" />
+        </div>
+        <div class="innerbox">
+          <h2>Project-2</h2>
+        </div>
+      </div>
+
+      <div class="project1content content2">
+        <h2 class="text-light">Project : Name</h2>
+        <p>A profile picture is the image that represents a social media account in all its interactions across a
+          platform.sellA profile picture is the image that represents a social media account in all its interactions
+          across a platform.</p>
+        <button><i class="fa-solid fa-link"></i> http/hello</button>
+      </div>
+    </section>
+    <!------------ PROJECT - 3 -------------------->
+    <section class="projectcontent project2">
+      <div class="project1 main main3">
+        <div class="projectimage">
+          <img src="./global.jpg" />
+        </div>
+        <div class="innerbox">
+          <h2>Project-3</h2>
+        </div>
+      </div>
+
+      <div class="project1content content3">
+        <h2 class="text-light">Project : Name</h2>
+        <p>A profile picture is the image that represents a social media account in all its interactions across a
+          platform.sellA profile picture is the image that represents a social media account in all its interactions
+          across a platform.</p>
+        <button><i class="fa-solid fa-link"></i> http/hello</button>
+      </div>
+    </section>
+  </div>
+  <footer class="contactpage">
+    <h1 class="text-center text-light pt-3">Contact</h1>
+    <div class="contect-innerbox">
+      <div class="details">
+        <h3 class="text-light pb-3">Personal Portfolio</h3>
+        <p class="text-light pb-3 para1">I’m a passionate Front-End Developer dedicated to crafting modern, responsive, and user-friendly websites and applications</p>
+      </div>
+      <div class="rightsidebox">
+      <div class="navigation">
+        <h4 class="text-light pb-3">Navigation</h4>
+        <div class="d-flex flex-column gap-3">
+           <a href="#home" class="text-light text-decoration-none">Home</a>
+        <a href="#about" class="text-light text-decoration-none">About</a>
+        <a href="#skills" class="text-light text-decoration-none">Skill</a>
+        <a href="#project" class="text-light text-decoration-none">Project</a>
+        <a href="#contact" class="text-light text-decoration-none">contact</a>
+        </div>
+      </div>
+      <div class="socialmedia">
+        <h4 class="text-light pb-3">Contact</h4>
+        <div  class="d-flex flex-column gap-3">
+          <a href="" class="text-light text-decoration-none"><i class="fa-brands fa-instagram"></i>Instagram</a>
+           <a href="" class="text-light text-decoration-none"><i class="fa-brands fa-facebook"></i>Facebook</a>
+            <a href="" class="text-light text-decoration-none"><i class="fa-brands fa-linkedin"></i>LinkedIn</a>
+             <a href="" class="text-light text-decoration-none"><i class="fa-brands fa-github"></i>GitHub</a>
+        </div>
+      </div>
+      </div>
+      <a href="#home" class="top" ><i class="fa-solid fa-arrow-up-long"></i></a>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
