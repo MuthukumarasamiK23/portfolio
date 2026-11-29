@@ -1527,7 +1527,7 @@ h1 {
 
     #home {
         width: 100%;
-        height: 127vh;
+       min-height: 127vh;
     }
 
     .herocontent {
@@ -1538,7 +1538,7 @@ h1 {
     .herosection {
         flex-direction: column;
         top: 93px;
-        width: 100%;
+        width: 95%;
     }
 
     .herocontent>button {
@@ -1547,7 +1547,7 @@ h1 {
 
     #home>video {
         width: 100%;
-        height: 170vh;
+       min-height: 170vh;
     }
 
     .herocontent p {
@@ -1555,14 +1555,16 @@ h1 {
     }
 
     .heroimage {
-        width: 100%;
+               width: 92%;
+        top: 78px;
+        left: 44%;
     }
 
     .heroimage img {
-        height: 339px;
-        top: 189px;
-        left: -156px;
-        width: 93%;
+                height: 339px;
+        top: 175px;
+        left: -133px;
+        width: 100%;
     }
 
     .contact button {
@@ -1580,7 +1582,7 @@ h1 {
 
     .contact {
         position: relative;
-        top: 400px;
+        top: 367px;
     }
 
     .code img {
@@ -1594,7 +1596,7 @@ h1 {
 
     .aboutme {
         position: relative;
-        height: 215vh;
+        min-height: 215vh;
         top: 225px;
         width: 100%;
     }
@@ -1658,13 +1660,13 @@ h1 {
         text-align: left;
     }
     .siklls{
-               height: 340vh;
+                     min-height: 300vh;
         position: relative;
         top: 225px;
     }
     .technicalname{
         flex-wrap: wrap;
-        margin-top: 60%;
+               margin-top: 20%;
     }
     .skillsbox{
         flex-wrap: wrap;
@@ -1675,7 +1677,7 @@ h1 {
     }
      .project {
        width: 100%;
-        height: 415vh;
+       min-height: 415vh;
         position: relative;
         top: 225px;
     }
@@ -1761,17 +1763,31 @@ h1 {
     }
 
 }
+@media only screen and (min-width:375px) and (max-width:600px) {
+        .heroimage img {
+            top: 170px;
+        }
+        .heroname p{
+                    top: 438px;
+        }
+            .contact {
+                top: 451px;
+            }
+}
 
 @media only screen and (min-width:400px) and (max-width:600px) {
     .heroimage img {
-        height: 369px;
+               height: 369px;
         top: 189px;
-        left: -166px;
+        left: -127px;
         width: 75%;
     }
 
     .heroimage {
         width: 100%;
+    }
+        .herocontent p {
+        top: 425px;
     }
     .innerbox {
         width: 350px;
@@ -1784,5 +1800,9 @@ h1 {
         clip-path: path("M 25 0 L 300 0 Q 350 0 350 40 L 350 180 Q 350 200 315 212 L 35 250 Q 0 250 0 220 L 0 30 Q 0 0 25 0 Z");
         left: -22px;
     }
+        .contact {
+        position: relative;
+        top: 440px;
+        }
 
 }
