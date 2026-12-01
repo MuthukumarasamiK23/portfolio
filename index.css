@@ -1527,7 +1527,7 @@ h1 {
 
     #home {
         width: 100%;
-       min-height: 127vh;
+       min-height: 104vh;
     }
 
     .herocontent {
@@ -1596,7 +1596,7 @@ h1 {
 
     .aboutme {
         position: relative;
-        min-height: 215vh;
+       min-height: 170vh;
         top: 225px;
         width: 100%;
     }
@@ -1660,7 +1660,7 @@ h1 {
         text-align: left;
     }
     .siklls{
-                     min-height: 300vh;
+                     min-height: 234vh;
         position: relative;
         top: 225px;
     }
